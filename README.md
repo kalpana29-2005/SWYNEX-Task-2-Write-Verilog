@@ -71,8 +71,6 @@ The waveform below shows the simulated input and output signals.
 The following screenshots are included in the `Evidence` folder:
 
 - `simulation-console.png.jpeg`
-
-- 
 - `waveform.png.jpeg`
 
 **Note:** GitHub displays the screenshots in this README only when both image files are uploaded to the `Evidence` folder with exactly these filenames.
